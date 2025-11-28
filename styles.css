@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom small utilities */
+:root { --accent: #06b6d4; }
+body { background: linear-gradient(135deg,#071124 0%,#0b2540 60%); }
